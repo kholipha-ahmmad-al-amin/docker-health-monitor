@@ -1,0 +1,17 @@
+{
+  "number": 131,
+  "name": "docker-health-monitor",
+  "title": "Docker Health Monitor",
+  "niche": "containerized service health reporting",
+  "target_user": "DevOps learners",
+  "primary_skill": "Docker and Python",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "devops",
+  "kind": "devops",
+  "workflow": "monitor a stream of records and surface threshold changes for containerized service health reporting.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain docker-health addresses containerized service health reporting; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 14,
+  "workflow_index": 1
+}
